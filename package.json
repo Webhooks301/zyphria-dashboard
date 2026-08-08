@@ -1,0 +1,12 @@
+{
+  "name": "zyphria",
+  "version": "1.0.0",
+  "description": "Zyphria Discord Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  }
+}
